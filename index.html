@@ -1,9 +1,27 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101010"><title>UMEPLAY® — Street Archive 服装档案</title><link rel="stylesheet" href="style.css?v=type2"><script defer src="catalog.js"></script><script defer src="app.js?v=type2"></script></head>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101010"><title>UMEPLAY® — Street Archive 服装档案</title><link rel="stylesheet" href="style.css?v=type2"><script defer src="catalog.js"></script><script defer src="app.js?v=type2"></script><link rel="stylesheet" href="journal.css"><script defer src="journal.js"></script></head>
 <body><header><a class="logo" href="#home" aria-label="UMEPLAY 首页"><img alt="UMEPLAY"><sup>®</sup></a><nav><a href="#archive">服装档案</a><button id="look">造型手册</button></nav><button class="searchBtn" id="searchOpen"><i class="glass"></i><span>搜索单品</span></button></header>
 <main><section id="home" class="hero"><div class="visual"><img id="cover" src="assets/duo.jpg" alt="SS RANK 双人造型"></div><div class="heroText"><div class="eyebrow accent">UMEPLAY® EDITORIAL</div><h1>STREET<br><em>ARCHIVE</em><i>.</i></h1><p>UMEPLAY 潮服 · 品牌视觉档案</p><a class="cta" href="#archive"><span class="gridIcon"></span>探索服装库</a></div><div class="slidePanel"><div class="eyebrow">LOOKBOOK <span id="slideNum">01 / 03</span></div><div id="slides"></div></div></section>
 <div class="tape" aria-hidden="true"></div>
-<section id="archive"><div class="sectionHead"><div><div class="eyebrow"><i></i> COLLECTION INDEX</div><h2>服装档案<span>/</span><em>The Collection</em></h2></div><div id="count" aria-live="polite"></div></div><div id="filters" aria-label="按系列筛选"></div><div id="cards"></div></section></main><footer>UMEPLAY® <span>GARMENT ARCHIVE</span><a href="#home">回到顶部 ↑</a></footer>
+<section id="archive"><div class="sectionHead"><div><div class="eyebrow"><i></i> COLLECTION INDEX</div><h2>服装档案<span>/</span><em>The Collection</em></h2></div><div id="count" aria-live="polite"></div></div><div id="filters" aria-label="按系列筛选"></div><div id="cards"></div></section><section id="brand-journal" aria-labelledby="journal-title" aria-roledescription="轮播">
+  <div class="journal-head">
+    <h2 id="journal-title">品牌动态 <span>/</span> <small>Brand Journal</small></h2>
+    <span class="journal-edition">UMEPLAY 前厅影像</span>
+  </div>
+  <div class="journal-stage" tabindex="0" aria-label="前厅照片，使用左右方向键切换">
+    <button class="journal-side journal-before" type="button" aria-label="查看上一张照片"><img alt=""></button>
+    <img class="journal-photo" loading="lazy" decoding="async" src="assets/journal/01.jpg" alt="金色灯箱下的 UMEPLAY 前厅">
+    <button class="journal-side journal-after" type="button" aria-label="查看下一张照片"><img alt=""></button>
+  </div>
+  <div class="journal-foot">
+    <div class="journal-info"><span class="journal-count">01 / 19</span><strong class="journal-caption">金色前厅</strong></div>
+    <div class="journal-controls">
+      <button type="button" data-action="prev" aria-label="上一张">←</button>
+      <button type="button" data-action="play">暂停</button>
+      <button type="button" data-action="next" aria-label="下一张">→</button>
+    </div>
+  </div>
+</section></main><footer>UMEPLAY® <span>GARMENT ARCHIVE</span><a href="#home">回到顶部 ↑</a></footer>
 <dialog id="detail" aria-labelledby="itemName"><button class="close" aria-label="关闭详情">×</button><div class="detailBody"><div id="detailPic"><img id="large" alt=""></div><article><div class="eyebrow accent" id="detailMeta"></div><h2 id="itemName"></h2><h3 id="itemChinese"></h3><p id="desc"></p><dl><dt>系列</dt><dd id="series"></dd><dt>色调</dt><dd id="color"></dd></dl><div id="views"></div></article></div></dialog>
 <dialog id="search" aria-labelledby="searchTitle"><button class="close" aria-label="关闭搜索">×</button><h2 id="searchTitle">搜索单品</h2><input id="query" type="search" placeholder="输入款名、系列或颜色" aria-label="输入款名、系列或颜色"><div id="results"></div></dialog>
 <dialog id="book" aria-labelledby="bookTitle"><button class="close" aria-label="关闭手册">×</button><div class="bookFrame"><img id="bookImg" alt=""><div><span class="eyebrow">EDITORIAL LOOKBOOK</span><h2 id="bookTitle"></h2><button id="prev">上一张</button><button id="next">下一张</button></div></div></dialog></body></html>
