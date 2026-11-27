@@ -3,7 +3,7 @@ const pad = n => String(n).padStart(2,"0");
 const groups = ["全部系列", ...new Set(catalog.map(item => item.series))];
 let slide = 0, bookIndex = 0;
 $(".logo img").src = brand.logo;
-$(".tape").innerHTML = Array.from({length:8},()=>"<b>✳</b> UMEPLAY® <b>✳</b> GARMENT ARCHIVE <b>✳</b> 服装视觉档案").join(" ");
+$(".tape").innerHTML = Array.from({length:8},()=>"<i></i> UMEPLAY® <i></i> GARMENT ARCHIVE <i></i> 服装视觉档案").join(" ");
 function makeButton(text, action, label) {
  const button = document.createElement("button");
  button.textContent = text;
